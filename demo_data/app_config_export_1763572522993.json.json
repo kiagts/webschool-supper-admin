@@ -1,0 +1,52 @@
+{
+  "collection": "app_config",
+  "exported_at": "2025-11-20T00:15:22.992",
+  "total_documents": 1,
+  "data": [
+    {
+      "id": "faq",
+      "description": "School Platform is a digital school management system that connects the needs of Schools, Parents, and Students to enhance teaching and learning activities that are high-quality, measurable, and integrated within a single platform. It offers various features such as Attendance, CBT, Assignments, School Management, Learning Content, Grade Settings, E-Report Cards, and Tuition Payment.",
+      "updated_date": "2025-11-17T15:02:47.616",
+      "title": "What is School Platform?",
+      "created_date": "2025-11-17T14:55:22.591",
+      "qa_list": [
+        {
+          "answer": "School Platform provides a variety of key features, such as Attendance, CBT, and Assignments. In addition, School Platform also offers other features including School Management, Learning Content, Grade Settings, E-Report Cards, and Tuition Payment.",
+          "question": "What Features Does School Platform Offer?"
+        },
+        {
+          "answer": "School Platform can be used by School Management, Teachers, Students, Parents, and the Education Office across various school levels, including Elementary (SD), Middle School (SMP), High School (SMA), and Vocational School (SMK).",
+          "question": "Who Can Use School Platform?"
+        },
+        {
+          "answer": "All school management systems in School Platform are integrated into a single platform. With School Platform, schools can manage various operational aspects—from administration and curriculum to communication with students and parents—all within one easy-to-use system.\n\nIts comprehensive and interconnected features enable greater efficiency, transparency, and collaboration within the school environment, creating a more structured, enjoyable, and effective teaching and learning experience.",
+          "question": "What Are the Advantages of School Platform?"
+        },
+        {
+          "answer": "To subscribe and access all the features of School Platform, you can contact the School Platform admin via WhatsApp at +6281288502222.",
+          "question": "How Do I Subscribe to School Platform?"
+        },
+        {
+          "question": "What If the School Admin Cannot Access the Portal / Forgot Username or Password?",
+          "answer": "Please contact the School Platform admin via WhatsApp at +6281288502222 or email support@mediasekolah.id"
+        },
+        {
+          "question": "Where Can School Platform Be Accessed?",
+          "answer": "School Platform can be used on all devices, including computers, laptops, tablets, and mobile phones."
+        },
+        {
+          "answer": "When subscribing to School Platform, you not only gain access to all its features, but you also receive technical guidance (Bimtek). During the Bimtek sessions, your school will receive webinars on data migration, feature introductions, and step-by-step guidance on how to use School Platform effectively.",
+          "question": "What Do You Get When Subscribing to School Platform?"
+        },
+        {
+          "answer": "Yes, School Platform ensures the security of your data, so you don’t need to worry about data leaks. School Platform is fully responsible for maintaining user data confidentiality, as stated in its Privacy Policy, section 6.",
+          "question": "Is User Data in School Platform Secure?"
+        },
+        {
+          "answer": "Please contact the Account Manager who has been assisting your school, or get in touch with the School Platform admin via WhatsApp at +6281288502222 or email support@mediasekolah.id.",
+          "question": "How Can Schools Renew Their School Platform Subscription?"
+        }
+      ]
+    }
+  ]
+}

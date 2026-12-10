@@ -1,0 +1,177 @@
+import 'package:material_ui/material_ui.dart';
+import 'package:teraschool/utility/responsive_builder.dart';
+import 'package:teraschool/widget/image_widget.dart';
+import '../../../constants.dart';
+
+class Jumbotron extends StatefulWidget {
+  final String bannerTitle;
+  final String bannerSubtitle;
+  final String bannerSubtitle2;
+  final String bannerImageUrl;
+
+  const Jumbotron({super.key, required this.bannerTitle, required this.bannerSubtitle, required this.bannerSubtitle2, required this.bannerImageUrl});
+
+  @override
+  State<Jumbotron> createState() => _JumbotronState();
+}
+
+class _JumbotronState extends State<Jumbotron> with TickerProviderStateMixin {
+  final ValueNotifier<bool> showMedia = ValueNotifier(false);
+  final ValueNotifier<bool> showTitle1 = ValueNotifier(false);
+  final ValueNotifier<bool> showDescription = ValueNotifier(false);
+  final ValueNotifier<bool> showButtons = ValueNotifier(false);
+  final ValueNotifier<bool> showImage = ValueNotifier(false);
+
+  late AnimationController _imageController;
+  late AnimationController _imageSlideController;
+  late Animation<Offset> _imageSlide;
+
+  @override
+  void initState() {
+    super.initState();
+    _startAnimations();
+
+    _imageSlideController = AnimationController(vsync: this, duration: const Duration(milliseconds: 800));
+
+    _imageSlide = Tween<Offset>(begin: const Offset(0, 0.5), end: const Offset(0, -0.1)).animate(CurvedAnimation(parent: _imageSlideController, curve: Curves.easeOut));
+
+    _imageController = AnimationController(vsync: this, duration: const Duration(seconds: 2));
+  }
+
+  void _startAnimations() async {
+    await Future.delayed(const Duration(milliseconds: 200));
+    showMedia.value = true;
+
+    await Future.delayed(const Duration(milliseconds: 300));
+    showTitle1.value = true;
+
+    await Future.delayed(const Duration(milliseconds: 300));
+    showDescription.value = true;
+
+    await Future.delayed(const Duration(milliseconds: 300));
+    showButtons.value = true;
+
+    await Future.delayed(const Duration(milliseconds: 300));
+    showImage.value = true;
+
+    _imageSlideController.forward();
+  }
+
+  @override
+  void dispose() {
+    _imageController.dispose();
+    _imageSlideController.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    Size size = MediaQuery.of(context).size;
+
+    return Row(
+      children: <Widget>[
+        Expanded(
+          flex: 3,
+          child: Column(
+            mainAxisAlignment: ResponsiveBuilder.isDesktop(context) ? MainAxisAlignment.start : MainAxisAlignment.center,
+            crossAxisAlignment: ResponsiveBuilder.isDesktop(context) ? CrossAxisAlignment.start : CrossAxisAlignment.center,
+            children: <Widget>[
+              if (!ResponsiveBuilder.isDesktop(context)) _buildAnimatedImage(),
+              // Row(
+              //   children: [
+              //     SvgPicture.asset("assets/images/vector/ministry.svg", semanticsLabel: 'ministry', height: 130),
+              //     Container(height: 55, color: Colors.black87, width: 1),
+              //     SizedBox(width: 10),
+              //     Column(
+              //       crossAxisAlignment: CrossAxisAlignment.start,
+              //       children: [
+              //         Text('Ministry', style: body(fontSize: 15)),
+              //         Text('of Higher Education', style: body(fontSize: 15)),
+              //         Text('and Scientific Research', style: body(fontSize: 15)),
+              //       ],
+              //     ),
+              //   ],
+              // ),
+              _buildAnimatedTitle("${widget.bannerTitle} ", Colors.black87, showMedia),
+              _buildAnimatedSubtitleTitle(widget.bannerSubtitle, showTitle1),
+              const SizedBox(height: 10),
+              _buildAnimatedDescription(widget.bannerSubtitle2, showDescription),
+            ],
+          ),
+        ),
+        if (ResponsiveBuilder.isDesktop(context)) Expanded(flex: 2, child: _buildAnimatedImage()),
+      ],
+    );
+  }
+
+  Widget _buildAnimatedTitle(String text, Color color, ValueNotifier<bool> isVisible) {
+    return ValueListenableBuilder<bool>(
+      valueListenable: isVisible,
+      builder: (_, visible, _) => AnimatedOpacity(
+        opacity: visible ? 1 : 0,
+        duration: const Duration(milliseconds: 600),
+        child: AnimatedSlide(
+          offset: visible ? Offset.zero : const Offset(0, 0.5),
+          duration: const Duration(milliseconds: 600),
+          child: Text(
+            text,
+            textAlign: !ResponsiveBuilder.isDesktop(context) ? TextAlign.center : TextAlign.left,
+            style: Theme.of(context).textTheme.bodyMedium?.copyWith(fontSize: ResponsiveBuilder.isDesktop(context) ? 58 : 36, color: color, height: 1.3, fontWeight: FontWeight.w500),
+          ),
+        ),
+      ),
+    );
+  }
+
+  Widget _buildAnimatedSubtitleTitle(String text, ValueNotifier<bool> isVisible) {
+    return ValueListenableBuilder<bool>(
+      valueListenable: isVisible,
+      builder: (_, visible, _) => AnimatedOpacity(
+        opacity: visible ? 1 : 0,
+        duration: const Duration(milliseconds: 700),
+        child: AnimatedSlide(
+          offset: visible ? Offset.zero : const Offset(0, 0.5),
+          duration: const Duration(milliseconds: 700),
+          child: Text(
+            text,
+            textAlign: !ResponsiveBuilder.isDesktop(context) ? TextAlign.center : TextAlign.left,
+            style: Theme.of(context).textTheme.bodyMedium?.copyWith(fontSize: ResponsiveBuilder.isDesktop(context) ? 32 : 20, height: 1.2, fontWeight: FontWeight.w500, color: kPrimaryColor),
+          ),
+        ),
+      ),
+    );
+  }
+
+  Widget _buildAnimatedDescription(String text, ValueNotifier<bool> isVisible) {
+    return ValueListenableBuilder<bool>(
+      valueListenable: isVisible,
+      builder: (_, visible, _) => AnimatedOpacity(
+        opacity: visible ? 1 : 0,
+        duration: const Duration(milliseconds: 800),
+        child: AnimatedSlide(
+          offset: visible ? Offset.zero : const Offset(0, 0.5),
+          duration: const Duration(milliseconds: 800),
+          child: Text(
+            text,
+            textAlign: !ResponsiveBuilder.isDesktop(context) ? TextAlign.center : TextAlign.start,
+            style: Theme.of(context).textTheme.bodyMedium?.copyWith(fontSize: ResponsiveBuilder.isDesktop(context) ? 18 : 13, color: kTextColor, height: 1.6),
+          ),
+        ),
+      ),
+    );
+  }
+
+  Widget _buildAnimatedImage() {
+    return ValueListenableBuilder<bool>(
+      valueListenable: showImage,
+      builder: (_, isVisible, _) => AnimatedOpacity(
+        opacity: isVisible ? 1 : 0,
+        duration: const Duration(milliseconds: 1000),
+        child: SlideTransition(
+          position: _imageSlide,
+          child: widget.bannerImageUrl.isNotEmpty ? ImageWidget(imageUrl: widget.bannerImageUrl) : Image.asset('assets/images/main.png'),
+        ),
+      ),
+    );
+  }
+}

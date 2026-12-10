@@ -1,0 +1,145 @@
+{
+  "collection": "feature_module",
+  "exported_at": "2025-11-20T00:17:46.859",
+  "total_documents": 4,
+  "data": [
+    {
+      "id": "7s1N12yj5t05m9ULTcnY",
+      "icon_media_type": "svg",
+      "description": "The Task feature in School Platform simplifies structured and flexible assignment management aligned with the curriculum, allowing teachers to adapt to students’ needs and supporting collaboration to build a modern educational ecosystem and future-ready competencies.",
+      "video_url": "https://www.youtube.com/watch?v=P6C80tM44QY",
+      "media": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2Ffeature_modules%2F1763205087045_media.png?alt=media&token=554cc412-07b5-41a2-a39f-0376bda3faec",
+      "media_type": "image",
+      "slug": "task",
+      "video_title": "Get to Know the Task Feature Better",
+      "updated_at": "2025-11-16T08:55:42.283",
+      "label": "Task",
+      "icon_media": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2Ffeature_modules%2F1763205120138_icon_media.svg?alt=media&token=d8b29331-b761-4801-aa1f-ebaf4fc8e547",
+      "order": 2,
+      "video_description": "Watch this short video to see how the Task feature works and the benefits it offers you. Easier, more efficient, and designed to meet your needs.",
+      "features": [
+        {
+          "icon_media_type": "svg",
+          "title": "Flexible Task Scheduling",
+          "description": "Create flexible, easy-to-manage task schedules to ensure all deadlines are well organized.",
+          "icon": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2Ffeature_modules%2F1763205120970_icon_0.svg?alt=media&token=fdea8e6b-3034-4703-8742-1a59deafad00"
+        },
+        {
+          "title": "Easy Online Access",
+          "icon": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2Ffeature_modules%2F1763205121761_icon_1.svg?alt=media&token=ab339165-c367-4acc-b42d-f44d8dc16f67",
+          "icon_media_type": "svg",
+          "description": "Completing assignments becomes more efficient with convenient access and the flexibility of online tasks."
+        },
+        {
+          "icon_media_type": "svg",
+          "title": "Automatic Grade Analysis",
+          "icon": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2Ffeature_modules%2F1763205122556_icon_2.svg?alt=media&token=a2b78235-f068-4a5f-a4ef-70f747358bbc",
+          "description": "Monitor student performance with analytical features that help teachers understand their learning needs."
+        }
+      ],
+      "title": "Practical & Proactive Task Management"
+    },
+    {
+      "id": "E7FtuAaHIuzGZv49ull3",
+      "icon_media_type": "svg",
+      "label": "Digital Based Test (DBT)",
+      "title": "School Platform Test System (MSTS)",
+      "slug": "digital-based-test",
+      "icon_media": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2Ffeature_modules%2F1763199844378_icon_media.svg?alt=media&token=256c6674-97eb-428c-a867-16a796afaf71",
+      "video_description": "Watch this short video to see how the DBT feature works and the benefits it offers you. Easier, more efficient, and designed to fit your needs.",
+      "updated_at": "2025-11-19T12:54:46.408",
+      "media": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2Ffeature_modules%2F1763198447001_media.png?alt=media&token=1366d2c2-b40e-4ddd-a3a3-7c2bfc594801",
+      "video_url": "https://www.youtube.com/watch?v=magdz7QrvyE",
+      "media_type": "image",
+      "features": [
+        {
+          "title": "Easy to Use",
+          "icon": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2Ffeature_modules%2F1763200996927_icon_0.svg?alt=media&token=0a99f9d7-6c8e-419d-802a-e20658aad363",
+          "icon_media_type": "svg",
+          "description": "Creating questions, setting schedules, and conducting exams becomes much more practical."
+        },
+        {
+          "description": "Exam data is protected, minimizing the risk of leaks and cheating.",
+          "icon_media_type": "svg",
+          "icon": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2Ffeature_modules%2F1763201000216_icon_1.svg?alt=media&token=ed64eca4-2f4f-4de1-8afb-364561c0240f",
+          "title": "Secure and Reliable"
+        },
+        {
+          "icon": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2Ffeature_modules%2F1763201005456_icon_2.svg?alt=media&token=9147a688-673d-4626-ba43-7c8a2d2c6987",
+          "title": "Fast Analysis and Assessment",
+          "description": "Exam results are instantly available for effective evaluation.",
+          "icon_media_type": "svg"
+        }
+      ],
+      "order": 1,
+      "video_title": "Get to Know the DBT Feature Better",
+      "description": "Digitize examinations with the Computer-Based Test feature, which simplifies scheduling, evaluation, and analysis while supporting technology-driven education to create an innovative generation and a productive learning environment."
+    },
+    {
+      "id": "KV59seK0RYNJ0CbrA2lA",
+      "media_type": "image",
+      "video_title": "Get to Know the Attendance Feature Better",
+      "order": 3,
+      "description": "Optimize school efficiency with an integrated attendance feature that simplifies recording, reporting, and analysis, while enabling parents and teachers to monitor attendance and collaborate to create a positive learning environment.",
+      "slug": "attendance",
+      "features": [
+        {
+          "title": "Integrated and Real-Time",
+          "description": "All attendance data is collected in one application that is easy to access and manage in real time.",
+          "icon_media_type": "svg",
+          "icon": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2Ffeature_modules%2F1763213136090_icon_0.svg?alt=media&token=921fced2-a553-4646-b49f-aa3c2aa7ae31"
+        },
+        {
+          "icon_media_type": "svg",
+          "title": "Accurate Reports and Analysis",
+          "icon": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2Ffeature_modules%2F1763213136877_icon_1.svg?alt=media&token=6d72670f-017a-4ab2-a1a5-79564485dd81",
+          "description": "Provides detailed reports and attendance analysis to support evaluation and improved discipline.\n"
+        },
+        {
+          "icon_media_type": "svg",
+          "description": "An automated system that simplifies management without manual recording, saving time for teachers and administrators.",
+          "icon": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2Ffeature_modules%2F1763213137476_icon_2.svg?alt=media&token=6b2b8422-79c9-40df-8fd3-8d4d68b76d57",
+          "title": "Automatic and Efficient"
+        }
+      ],
+      "label": "Attendance",
+      "video_description": "Watch this short video to see how the Attendance feature works and the benefits it offers you. Easier, more efficient, and designed to meet your needs.",
+      "icon_media_type": "svg",
+      "media": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2Ffeature_modules%2F1763258106884_media.png?alt=media&token=ff56daaa-349d-422c-8443-f437181fdfd2",
+      "updated_at": "2025-11-16T08:55:23.846",
+      "title": "Effortlessly Manage & Monitor Attendance",
+      "video_url": "https://www.youtube.com/watch?v=P6C80tM44QY",
+      "icon_media": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2Ffeature_modules%2F1763213134543_icon_media.svg?alt=media&token=ed4a7844-dfd0-4311-8abf-a81b9f95bcd2"
+    },
+    {
+      "id": "OFqAFVGWWFMYA6oIDwNT",
+      "icon_media": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2Ffeature_modules%2F1763213855360_icon_media.svg?alt=media&token=f5732635-9b9f-44f3-8980-c5f7e31f64a3",
+      "video_title": "Get to Know the School Management Feature Better",
+      "media": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2Ffeature_modules%2F1763213721230_media.jpg?alt=media&token=f602bed9-e5bf-49b4-bd32-195b4cc69de9",
+      "video_description": "Watch this short video to see how the School Management feature works and the benefits it offers you. Easier, more efficient, and designed to meet your needs.",
+      "title": "Efficient School Management with the School Management Feature",
+      "video_url": "https://www.youtube.com/watch?v=P6C80tM44QY",
+      "description": "The School Management feature from School Platform simplifies data management, supports administration and learning, and helps student development to create high-quality education that meets the needs of today and the future.",
+      "slug": "school-management",
+      "features": [
+        {
+          "description": "Easily manage data through a transparent assessment system, structured attendance management, and organized extracurricular activities.",
+          "icon_media_type": "svg",
+          "icon": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2Ffeature_modules%2F1763213862072_icon_0.svg?alt=media&token=2729105e-3a6f-492a-bde1-646d53ac6150",
+          "title": "Centralized Data Management"
+        },
+        {
+          "icon": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2Ffeature_modules%2F1763213863729_icon_1.svg?alt=media&token=41d94cd7-d80a-4817-a4d3-30a91e87abe9",
+          "title": "Comprehensive Report Access",
+          "icon_media_type": "svg",
+          "description": "Monitor school performance indicators, academic achievements, and attendance data to support continuous evaluation."
+        }
+      ],
+      "label": "School Management",
+      "order": 4,
+      "icon_media_type": "svg",
+      "media_type": "image",
+      "updated_at": "2025-11-16T08:55:53.044"
+    }
+  ]
+}

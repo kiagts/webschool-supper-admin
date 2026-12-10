@@ -1,0 +1,222 @@
+// trusted_by_country.dart
+import 'dart:convert';
+
+import 'package:material_ui/material_ui.dart';
+import 'package:flutter/services.dart' show rootBundle;
+import 'package:syncfusion_flutter_maps/maps.dart';
+import 'package:teraschool/ui/frontend/constants.dart';
+import 'package:teraschool/utility/constant.dart';
+import 'package:teraschool/utility/responsive_builder.dart';
+import '../../../../../utility/text_style.dart';
+
+class TrustedByCountry extends StatefulWidget {
+  const TrustedByCountry({super.key});
+
+  @override
+  State<TrustedByCountry> createState() => _TrustedByCountryState();
+}
+
+class _TrustedByCountryState extends State<TrustedByCountry> {
+  // -----------------------------------------------------------------------
+  // 1. LIST OF COUNTRIES THAT ARE “TRUSTED”
+  // -----------------------------------------------------------------------
+  // Replace / extend this list with the countries you want to highlight.
+  final List<String> _trustedCountries = [
+    'Indonesia',
+    'Malaysia',
+    'Singapore',
+    'Thailand',
+    'Philippines',
+    'Vietnam',
+    'Australia',
+    'United States',
+    'United Kingdom',
+    'Germany',
+    'Algeria',
+    'United States of America',
+    'Turkey',
+    'Zimbabwe',
+    'New Zealand',
+    'Mexico',
+  ];
+
+  late MapShapeSource _mapSource;
+  late MapZoomPanBehavior _zoomPanBehavior;
+  bool _isLoading = true;
+
+  @override
+  void initState() {
+    super.initState();
+    _zoomPanBehavior = MapZoomPanBehavior(
+      enablePinching: false,
+      enablePanning: false,
+      enableDoubleTapZooming: false,
+      minZoomLevel: 1.0,
+      maxZoomLevel: 10.0,
+      zoomLevel: 1.0,
+      showToolbar: false,
+    );
+    _loadMapData();
+  }
+
+  // -----------------------------------------------------------------------
+  // 2. LOAD GEO-JSON + BUILD MAP SOURCE
+  // -----------------------------------------------------------------------
+  Future<void> _loadMapData() async {
+    try {
+      // 2.1 Load the GeoJSON (same file you use elsewhere)
+      final String geoJsonString = await rootBundle.loadString('assets/world_map.json');
+      final Map<String, dynamic> geoJson = jsonDecode(geoJsonString);
+      final List<dynamic> features = geoJson['features'] as List<dynamic>;
+
+      // 2.2 Build a list of CountryData (count = 1 for trusted, 0 otherwise)
+      final List<CountryData> countryData = features.map((feature) {
+        final String countryName = feature['properties']['name'] as String;
+        final int count = _trustedCountries.contains(countryName) ? 1 : 0;
+        return CountryData(country: countryName, count: count);
+      }).toList();
+
+      // 2.3 Create the MapShapeSource
+      _mapSource = MapShapeSource.asset(
+        'assets/world_map.json',
+        shapeDataField: 'name',
+        dataCount: countryData.length,
+        primaryValueMapper: (int index) => countryData[index].country,
+        shapeColorValueMapper: (int index) {
+          return countryData[index].count == 0 ? kGrey : kPrimaryColor.withOpacity(0.7);
+        },
+        bubbleSizeMapper: (int index) {
+          // Show a bubble only for trusted countries
+          if (countryData[index].count == 0) return 0.0;
+          return 12.0; // fixed size – you can scale if you want
+        },
+        bubbleColorValueMapper: (int index) {
+          if (countryData[index].count == 0) return Colors.transparent;
+          return kPrimaryColor.withOpacity(0.5);
+        },
+      );
+
+      setState(() => _isLoading = false);
+    } catch (e) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(content: Text('Error loading map data')),
+      );
+      setState(() => _isLoading = false);
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final bool isDesktop = ResponsiveBuilder.isDesktop(context);
+    final double horizontalPadding = isDesktop ? desktopContentPadding : kSpacing;
+    final double verticalPadding = isDesktop ? 60 : kSpacing;
+
+    return Container(
+      padding: EdgeInsets.symmetric(
+        horizontal: horizontalPadding,
+        vertical: verticalPadding,
+      ),
+      child: Column(
+        children: [
+          // --------------------------------------------------------------
+          // 3. HEADLINE + SUBTITLE (same as original widget)
+          // --------------------------------------------------------------
+          Padding(
+            padding: EdgeInsets.symmetric(horizontal: isDesktop ? 100 : 0, vertical: 20),
+            child: Column(
+              children: [
+                RichText(
+                  textAlign: TextAlign.center,
+                  text: TextSpan(
+                    style: bodySemiBold(fontSize: 38, height: 1.1),
+                    children: [
+                      const TextSpan(text: 'Trusted by'),
+                      TextSpan(
+                        text: ' 1,500+ ',
+                        style: TextStyle(color: kPrimaryColor),
+                      ),
+                      const TextSpan(text: 'Institutions to Drive Digital Innovation in Education'),
+                    ],
+                  ),
+                ),
+                const SizedBox(height: 12),
+                Text(
+                  'Media Sekolah delivers digital solutions that simplify school management and learning processes, helping improve operational efficiency and the overall quality of education.',
+                  style: body(fontSize: 16, height: 1.6, color: Colors.black54),
+                  textAlign: TextAlign.center,
+                ),
+              ],
+            ),
+          ),
+
+          const SizedBox(height: 40),
+
+          // --------------------------------------------------------------
+          // 4. VECTOR MAP
+          // --------------------------------------------------------------
+          _isLoading
+              ? const Center(child: CircularProgressIndicator())
+              : AspectRatio(
+                  aspectRatio: 16 / 9, // nice widescreen ratio
+                  child: SfMaps(
+                    layers: [
+                      MapShapeLayer(
+                        source: _mapSource,
+                        zoomPanBehavior: _zoomPanBehavior,
+                        showDataLabels: false,
+
+                        bubbleSettings: const MapBubbleSettings(
+                          minRadius: 0,
+                          maxRadius: 20,
+                          strokeColor: Colors.white,
+                          strokeWidth: 1.5,
+                        ),
+                        tooltipSettings: const MapTooltipSettings(
+                          color: Colors.white,
+                          strokeColor: Colors.grey,
+                        ),
+                        shapeTooltipBuilder: (BuildContext context, int index) {
+                          // Use the primaryValueMapper to get the country name
+                          final String country = _mapSource.primaryValueMapper!(index);
+                          final bool isTrusted = _trustedCountries.contains(country);
+
+                          return Padding(
+                            padding: const EdgeInsets.all(8.0),
+                            child: Column(
+                              mainAxisSize: MainAxisSize.min,
+                              children: [
+                                Text(
+                                  country,
+                                  style: bodyBold(fontSize: 14, color: Colors.black),
+                                ),
+                                if (isTrusted)
+                                  const Text(
+                                    'Trusted',
+                                    style: TextStyle(
+                                      color: kPrimaryColor,
+                                      fontWeight: FontWeight.bold,
+                                    ),
+                                  ),
+                              ],
+                            ),
+                          );
+                        },
+                      ),
+                    ],
+                  ),
+                ),
+        ],
+      ),
+    );
+  }
+}
+
+// -----------------------------------------------------------------------
+// Helper model (same as in CountryStatisticsPage)
+// -----------------------------------------------------------------------
+class CountryData {
+  final String country;
+  final int count; // 1 = trusted, 0 = not trusted
+
+  CountryData({required this.country, required this.count});
+}

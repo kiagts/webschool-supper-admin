@@ -1,0 +1,253 @@
+{
+  "collection": "package",
+  "exported_at": "2025-11-20T00:18:26.218",
+  "total_documents": 3,
+  "data": [
+    {
+      "id": "20h7t2t4X09f4zTispyw",
+      "per_active_staff_charge": 10000,
+      "features": [
+        {
+          "name": "PUBLIC_WEBSITE",
+          "enable": true
+        },
+        {
+          "enable": true,
+          "name": "STUDENT"
+        },
+        {
+          "name": "EVENT",
+          "enable": true
+        },
+        {
+          "enable": true,
+          "name": "NOTICEBOARD"
+        },
+        {
+          "enable": true,
+          "name": "STUDENT_ATTENDANCE"
+        },
+        {
+          "enable": true,
+          "name": "TEACHER_ATTENDANCE"
+        },
+        {
+          "name": "CLASS_ROUTINE",
+          "enable": true
+        },
+        {
+          "enable": true,
+          "name": "SUBJECT"
+        },
+        {
+          "name": "CLASSROOM",
+          "enable": true
+        },
+        {
+          "name": "TEACHER_ASSIGNMENT",
+          "enable": true
+        },
+        {
+          "enable": true,
+          "name": "TEACHER_SCHEDULE"
+        },
+        {
+          "name": "FORUM",
+          "enable": false
+        },
+        {
+          "enable": true,
+          "name": "QUIZ"
+        },
+        {
+          "name": "COURSE",
+          "enable": false
+        },
+        {
+          "name": "TASK",
+          "enable": true
+        },
+        {
+          "name": "WHITEBOARD",
+          "enable": false
+        },
+        {
+          "enable": false,
+          "name": "AI_TOOLS"
+        }
+      ],
+      "prepaid_charge": 1250000,
+      "name": "Standart",
+      "no_of_student": 250,
+      "no_of_staff": 50,
+      "type": "pre_paid",
+      "days": 30,
+      "per_active_student_charge": 6000,
+      "description": "Paket Standart dengan fitur dasar"
+    },
+    {
+      "id": "Z8pN9sa2lmq4LhjjMuyb",
+      "name": "Pro",
+      "features": [
+        {
+          "name": "PUBLIC_WEBSITE",
+          "enable": true
+        },
+        {
+          "name": "STUDENT",
+          "enable": true
+        },
+        {
+          "name": "EVENT",
+          "enable": true
+        },
+        {
+          "enable": true,
+          "name": "NOTICEBOARD"
+        },
+        {
+          "name": "STUDENT_ATTENDANCE",
+          "enable": true
+        },
+        {
+          "name": "TEACHER_ATTENDANCE",
+          "enable": true
+        },
+        {
+          "enable": true,
+          "name": "CLASS_ROUTINE"
+        },
+        {
+          "enable": true,
+          "name": "SUBJECT"
+        },
+        {
+          "name": "CLASSROOM",
+          "enable": true
+        },
+        {
+          "name": "TEACHER_ASSIGNMENT",
+          "enable": true
+        },
+        {
+          "enable": true,
+          "name": "TEACHER_SCHEDULE"
+        },
+        {
+          "name": "FORUM",
+          "enable": true
+        },
+        {
+          "name": "QUIZ",
+          "enable": true
+        },
+        {
+          "enable": true,
+          "name": "COURSE"
+        },
+        {
+          "name": "TASK",
+          "enable": true
+        },
+        {
+          "enable": true,
+          "name": "WHITEBOARD"
+        },
+        {
+          "name": "AI_TOOLS",
+          "enable": false
+        }
+      ],
+      "no_of_student": 1000,
+      "per_active_student_charge": 10000,
+      "prepaid_charge": 4500000,
+      "description": "Paket Pro dengan fitur lengkap",
+      "per_active_staff_charge": 15000,
+      "no_of_staff": 250,
+      "days": 30,
+      "type": "pre_paid"
+    },
+    {
+      "id": "dGJTzNFLlXaMqhpfvAep",
+      "name": "Premium",
+      "description": "Paket Premium dengan sistem post-paid",
+      "per_active_staff_charge": 20000,
+      "days": 30,
+      "no_of_staff": 0,
+      "features": [
+        {
+          "name": "PUBLIC_WEBSITE",
+          "enable": true
+        },
+        {
+          "name": "STUDENT",
+          "enable": true
+        },
+        {
+          "enable": true,
+          "name": "EVENT"
+        },
+        {
+          "name": "NOTICEBOARD",
+          "enable": true
+        },
+        {
+          "enable": true,
+          "name": "STUDENT_ATTENDANCE"
+        },
+        {
+          "enable": true,
+          "name": "TEACHER_ATTENDANCE"
+        },
+        {
+          "name": "CLASS_ROUTINE",
+          "enable": true
+        },
+        {
+          "enable": true,
+          "name": "SUBJECT"
+        },
+        {
+          "enable": true,
+          "name": "CLASSROOM"
+        },
+        {
+          "enable": true,
+          "name": "TEACHER_ASSIGNMENT"
+        },
+        {
+          "enable": true,
+          "name": "TEACHER_SCHEDULE"
+        },
+        {
+          "name": "FORUM",
+          "enable": true
+        },
+        {
+          "name": "QUIZ",
+          "enable": true
+        },
+        {
+          "enable": true,
+          "name": "COURSE"
+        },
+        {
+          "enable": true,
+          "name": "TASK"
+        },
+        {
+          "enable": true,
+          "name": "WHITEBOARD"
+        },
+        {
+          "name": "AI_TOOLS",
+          "enable": true
+        }
+      ],
+      "no_of_student": 0,
+      "prepaid_charge": 0,
+      "per_active_student_charge": 15000,
+      "type": "post_paid"
+    }
+  ]
+}

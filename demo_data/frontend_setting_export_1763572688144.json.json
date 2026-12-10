@@ -1,0 +1,488 @@
+{
+  "collection": "frontend_setting",
+  "exported_at": "2025-11-20T00:18:08.135",
+  "total_documents": 6,
+  "data": [
+    {
+      "id": "about_page",
+      "sections": [
+        {
+          "section_background_color": "#0000FF",
+          "section_stroke_width": 0,
+          "section_stroke_color": "#000000",
+          "section_subtitle": "Challenges in Indonesia’s Education Sector",
+          "section_title": "Background",
+          "blocks": [
+            {
+              "id": "1",
+              "description": "Indonesia’s education system continues to face several key challenges, including unequal resource distribution, complicated administrative processes, and limited adoption of technology. Many schools still rely heavily on traditional methods, leading to inefficiencies in managing and conducting teaching and learning activities.",
+              "image_stroke_color": "",
+              "image_stroke_width": null,
+              "title": "Challenges in Indonesia’s Education Sector",
+              "icon": null,
+              "icon_type": null,
+              "image": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2F1763317126663_section_0_block_0_img.png?alt=media&token=23a26979-1ac2-4c58-91ea-c91b68611f59",
+              "label": "",
+              "image_type": "image",
+              "image_shape": "none",
+              "image_position": "left"
+            }
+          ],
+          "id": "1",
+          "section_type": "single_block",
+          "section_description": ""
+        },
+        {
+          "section_title": "Our Mission",
+          "id": "2",
+          "section_stroke_width": null,
+          "section_subtitle": "Challenges in Indonesia’s Education Sector",
+          "blocks": [
+            {
+              "label": "",
+              "image_shape": "none",
+              "title": "Improving the Quality of Education Through Technology",
+              "image_position": "right",
+              "image_stroke_width": null,
+              "image_type": "image",
+              "image_stroke_color": "",
+              "icon": null,
+              "image": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2F1763318180123_section_1_block_0_img.png?alt=media&token=24b4ee14-9f55-4b2c-ab10-92875ff37e5a",
+              "description": "Our mission is to help schools leverage technology to increase the efficiency and effectiveness of the teaching and learning process, supported by a system that simplifies administrative management.",
+              "icon_type": null,
+              "id": "1"
+            }
+          ],
+          "section_stroke_color": "",
+          "section_background_color": "",
+          "section_description": "",
+          "section_type": "single_block"
+        }
+      ],
+      "team_experience_text": "Seluruh data sekolah tersimpan di cloud dengan enkripsi tingkat tinggi. Ini memungkinkan akses informasi secara instan, serta menjaga privasi dan keamanan seluruh pengguna, baik guru, siswa, maupun wali murid.",
+      "main_about_subtitle": "Membantu Sekolah Bertransformasi Secara Digital",
+      "main_about_description": "Kami adalah penyedia platform manajemen sekolah berbasis cloud yang didesain untuk menyederhanakan proses administrasi dan mendukung pembelajaran digital secara menyeluruh. Dengan teknologi yang aman, fleksibel, dan mudah digunakan, kami hadir untuk mempercepat transformasi digital di dunia pendidikan. Misi kami adalah menciptakan lingkungan sekolah yang lebih terorganisir, terhubung, dan efisien melalui solusi teknologi yang terjangkau dan scalable.",
+      "about_items": [
+        {
+          "id": "1",
+          "subtitle": "Satu platform, berbagai kebutuhan pendidikan",
+          "description": "Dari pengelolaan data siswa dan guru, jadwal pelajaran, tugas, hingga forum diskusi—semua dapat diakses dan diatur dari satu sistem terpadu. Ini memungkinkan sekolah menjalankan operasional sehari-hari dengan lebih efisien dan minim kesalahan.",
+          "title": "Solusi Terintegrasi",
+          "image": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2F1748612172936_about_item_0.jpg?alt=media&token=ebcc88e7-fa1b-43a6-9498-bed8a3842a35",
+          "color": 4294940672
+        },
+        {
+          "color": 4294924066,
+          "title": "Kemudahan Penggunaan",
+          "image": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2F1748612174972_about_item_1.jpg?alt=media&token=588690a3-5d90-44bf-ae72-08c8d0389f71",
+          "description": "Platform kami dirancang dengan antarmuka yang intuitif, sehingga pengguna dari berbagai latar belakang teknologi dapat menggunakannya dengan mudah. Tidak perlu pelatihan kompleks—cukup login dan mulai.",
+          "id": "2",
+          "subtitle": "Guru, siswa, dan wali murid"
+        }
+      ],
+      "header_image": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2F1763284788373_header.jpg?alt=media&token=c271cd6d-cb98-4670-bfd5-5eb3ace866ab",
+      "team_experience_image": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2F1748612178711_team_experience.jpg?alt=media&token=926ff284-d2f4-4826-96a6-7d0a4444627a",
+      "main_about_title": "Tentang Kami"
+    },
+    {
+      "id": "contact_page",
+      "header_image": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/contact_page_settings%2F1748612207954_header_image.jpg?alt=media&token=dfd11899-1dc9-450e-b469-a1eb5412270f"
+    },
+    {
+      "id": "feature_page",
+      "technology_beliefs": [
+        {
+          "id": "1",
+          "color": 4278238420,
+          "image": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2F1748611965119_belief_0.jpg?alt=media&token=4eaa86ba-d2f8-4d99-a99a-6fffbd039f50",
+          "title": "System Cloud",
+          "description": "Seluruh data tersimpan di server cloud yang aman dan handal, memungkinkan akses dan manajemen sekolah secara fleksibel, baik dari perangkat desktop maupun mobile.",
+          "subtitle": "Akses kapan saja, dari mana saja"
+        },
+        {
+          "image": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2F1748611967692_belief_1.jpg?alt=media&token=ebc11328-356b-4782-86cb-8a3f6d715f24",
+          "subtitle": "Keamanan Data Prioritas Utama",
+          "title": "Secure Data",
+          "description": "Dengan enkripsi data tingkat tinggi, autentikasi berlapis, dan backup otomatis, kami menjaga data sekolah, siswa, dan guru tetap aman dari ancaman digital.",
+          "color": 4280391411,
+          "id": "2"
+        },
+        {
+          "title": "Quiz & Ujian Online",
+          "description": "Guru dapat membuat kuis dan ujian secara digital, lengkap dengan pengaturan waktu, jenis soal, dan sistem koreksi otomatis untuk mempermudah penilaian.",
+          "id": "3",
+          "color": 4294940672,
+          "subtitle": "Evaluasi otomatis, cepat, dan terukur",
+          "image": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2F1748611969600_belief_2.jpg?alt=media&token=db7768d7-de07-44bf-86b5-9251d9b90082"
+        },
+        {
+          "subtitle": "Sumber belajar digital terpusat",
+          "color": 4278238420,
+          "id": "4",
+          "title": "Learning Center",
+          "image": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2F1748611971747_belief_3.jpg?alt=media&token=7c427ae0-8d35-4fd0-8e6f-5e40d09c79f6",
+          "description": "Siswa dapat mengakses materi pembelajaran, video, dan dokumen penting dari guru kapan saja, tanpa batasan ruang dan waktu."
+        },
+        {
+          "color": 4294951175,
+          "subtitle": "Kolaborasi dan Diskusi",
+          "id": "5",
+          "title": "Forum Sekolah",
+          "image": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2F1748611973423_belief_4.jpg?alt=media&token=d01a134c-a85e-4876-828c-9328adb223be",
+          "description": "Fitur komunitas interaktif bagi siswa, guru, dan wali murid untuk berdiskusi, bertukar ide, serta membangun komunikasi yang sehat dan terbuka."
+        },
+        {
+          "image": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2F1748611974895_belief_5.jpg?alt=media&token=6f0641d5-efc3-4e7d-8018-36305ac49882",
+          "description": "Fasilitas pembelajaran daring dengan integrasi video meeting, materi digital, dan fitur interaktif untuk pengalaman kelas yang lebih fleksibel.",
+          "subtitle": "Belajar secara live atau rekaman",
+          "id": "6",
+          "title": "Online Course & Virtual",
+          "color": 4280391411
+        }
+      ],
+      "team_experience_text": "Berpengalaman mengangani platform pendidikan di beberapa sekolah",
+      "header_image": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2F1762725915848_header.jpg?alt=media&token=6f2825d0-086b-410b-bec1-b064ca51abea",
+      "main_feature_title": "Manajemen Sekolah Modern",
+      "sections": [
+        {
+          "blocks": [],
+          "id": "1",
+          "section_subtitle": "Abensi Kehadiran",
+          "section_description": "Default biometric section description",
+          "section_title": "Biometric",
+          "section_type": "flyer",
+          "section_stroke_width": 0,
+          "section_stroke_color": "#000000",
+          "section_background_color": "#0000FF"
+        }
+      ],
+      "main_feature_description": "Aplikasi ini dirancang sebagai solusi manajemen sekolah berbasis cloud yang lengkap dan terintegrasi. Dengan satu dashboard utama, sekolah dapat mengelola seluruh aktivitas administrasi dan akademik secara efisien—mulai dari pendataan siswa dan guru, pengaturan kelas dan jadwal pelajaran, pencatatan absensi digital harian, hingga pembuatan laporan akademik yang akurat dan otomatis. Semua proses dilakukan secara real-time, sehingga memudahkan pihak sekolah dalam memantau perkembangan siswa, memfasilitasi komunikasi antar pihak, dan mengambil keputusan yang lebih cepat berdasarkan data aktual.",
+      "main_feature_subtitle": "Satu platform untuk semua kebutuhan operasional sekolah",
+      "team_experience_image": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2F1748611977456_team_experience.jpg?alt=media&token=7fc863bb-750c-4d89-b968-08bf9588028f"
+    },
+    {
+      "id": "home_page",
+      "banner_subtitle": "Trusted Education Platform",
+      "feature_blocks": [
+        {
+          "image": "",
+          "description": "Kelola seluruh aktivitas sekolah mulai dari data siswa, guru, jadwal pelajaran, hingga absensi harian dalam satu platform terpusat berbasis cloud. Aplikasi ini dirancang untuk memudahkan pengelolaan administrasi sekolah secara digital dengan antarmuka yang ramah pengguna, sistem keamanan tinggi, serta akses yang fleksibel kapan saja dan di mana saja. ",
+          "title": "Manajemen Sekolah Digital",
+          "order": 0,
+          "id": "1"
+        },
+        {
+          "image": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2F1748610721217_feature_1.jpg?alt=media&token=5c748d2c-cda4-4db4-8ccf-3cf40b09d6fb",
+          "order": 1,
+          "title": "Modern & Terintegrasi",
+          "description": "Platform all-in-one untuk administrasi sekolah, pembelajaran daring, dan pelaporan real-time bagi guru, siswa, dan wali murid.",
+          "id": "2"
+        },
+        {
+          "description": "Tingkatkan efisiensi operasional sekolah dengan sistem berbasis SaaS yang mendukung akademik, komunikasi, dan keuangan sekolah.",
+          "title": "Transformasi Digital",
+          "order": 2,
+          "id": "3",
+          "image": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2F1748610722048_feature_2.jpg?alt=media&token=86e8b2a3-4c7a-4301-98de-1c8b891c8d4b"
+        }
+      ],
+      "sections": [
+        {
+          "id": "1762724684113",
+          "section_title": "Trusted and Supported by Reputable Partners",
+          "section_description": "An Efficient, Integrated, Adaptive, and Engaging Digital Solution",
+          "section_stroke_color": "#000000",
+          "section_type": "logo_strip",
+          "section_stroke_width": 1,
+          "blocks": [
+            {
+              "image_shape": "none",
+              "label": "",
+              "image_stroke_width": null,
+              "icon": "",
+              "image_stroke_color": "",
+              "id": "1",
+              "description": "",
+              "title": "POSI Olimpiade",
+              "icon_type": null,
+              "image_position": null,
+              "image_type": "image",
+              "image": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2F1763480400614_section_0_block_0_img.png?alt=media&token=c49c3e36-f05d-4e44-bd73-74d2170d00a6"
+            },
+            {
+              "image_position": null,
+              "image": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2F1762841078227_section_0_block_1_img.svg?alt=media&token=0e63a9a9-3130-42a6-b0b5-85f6fa738c49",
+              "image_shape": "none",
+              "description": "",
+              "title": "Google",
+              "label": "",
+              "icon": "",
+              "icon_type": null,
+              "image_stroke_color": "",
+              "image_stroke_width": null,
+              "id": "2",
+              "image_type": "svg"
+            }
+          ],
+          "section_background_color": "#FFFFFF",
+          "section_subtitle": "The Value We Provide and Dedicate"
+        },
+        {
+          "section_type": "feature_tab",
+          "section_background_color": "",
+          "section_title": "Core Value",
+          "id": "2",
+          "section_stroke_width": null,
+          "section_stroke_color": "",
+          "blocks": [
+            {
+              "image_stroke_width": null,
+              "description": "Optimize school management with an integrated digital solution. Monitor every aspect of education in real time — from attendance to learning outcomes — so schools can focus on student development without being burdened by daily administrative tasks.",
+              "image_type": "image",
+              "image_position": null,
+              "id": "1",
+              "title": "Lead School Transformation with an Integrated Solution",
+              "image_shape": "none",
+              "image": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2F1763326789785_section_1_block_0_img.png?alt=media&token=316b94da-d75e-4c1d-b6bd-e63c56c6edd0",
+              "image_stroke_color": "",
+              "icon": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2F1762850632098_section_1_block_0_icon.svg?alt=media&token=9ddb3964-e794-4c47-a13f-8c05b2c80b8e",
+              "label": "School Management",
+              "icon_type": "svg"
+            },
+            {
+              "image_stroke_width": null,
+              "image_type": "image",
+              "id": "2",
+              "image_position": null,
+              "icon_type": "svg",
+              "icon": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2F1762850720881_section_1_block_1_icon.svg?alt=media&token=f170c0bb-e149-40cb-a0c4-4c7c8da12318",
+              "image_stroke_color": "",
+              "title": "Digital Convenience for Better Education",
+              "label": "Teacher",
+              "description": "Simplify administrative tasks so teachers can focus on creating a positive impact on student development. Empower your educators with practical digital tools to boost effectiveness and make the learning experience more enjoyable.",
+              "image": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2F1762853515025_section_1_block_1_img.png?alt=media&token=ca345fd2-0e24-47d0-ae6e-47f107017195",
+              "image_shape": "none"
+            },
+            {
+              "image_stroke_color": "",
+              "title": "Track Your Child’s Learning Progress to Support Their Full Potential",
+              "description": "Make the learning journey smoother! Students can study more effectively, while parents stay connected to their child’s growth through instant access to academic data. Everything becomes easier, faster, and more transparent.",
+              "icon_type": "svg",
+              "image_type": "image",
+              "label": "Student & Parents",
+              "image_shape": "none",
+              "image": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2F1762853732134_section_1_block_2_img.png?alt=media&token=f8bb7371-8b70-4911-b4d1-25b15aa0a464",
+              "icon": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2F1762850880302_section_1_block_2_icon.svg?alt=media&token=c5d2fb84-d8f4-442e-ae54-79939d76f469",
+              "image_position": null,
+              "image_stroke_width": null,
+              "id": "3"
+            },
+            {
+              "image_position": null,
+              "icon_type": "svg",
+              "description": "Leave outdated methods behind! With our digital solution, school administrators can complete routine tasks faster, reduce errors, and boost efficiency — saving time to focus on what truly matters.",
+              "id": "4",
+              "image_type": "image",
+              "label": "Administrator",
+              "icon": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2F1762850881304_section_1_block_3_icon.svg?alt=media&token=788b23ae-27e8-4d0f-bc81-0b3da01579eb",
+              "image": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2F1762853519983_section_1_block_3_img.png?alt=media&token=55236529-9f9a-4c39-97b7-5603ce4b8a3b",
+              "image_shape": "none",
+              "image_stroke_width": null,
+              "title": "Automate Administrative Tasks for Faster, More Accurate Work",
+              "image_stroke_color": ""
+            },
+            {
+              "image_shape": "none",
+              "id": "5",
+              "image_position": null,
+              "icon": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2F1762850881852_section_1_block_4_icon.svg?alt=media&token=8d6f5dbf-80dc-4628-8afa-74d304e19c4b",
+              "image_stroke_color": "",
+              "label": "Education Department",
+              "image_stroke_width": null,
+              "description": "Enjoy the convenience of monitoring school performance instantly. Access real-time insights to make faster, smarter strategic decisions that elevate the quality of education across all the schools you oversee.",
+              "title": "Enhance Education Quality with Accurate Real-Time Data",
+              "icon_type": "svg",
+              "image_type": "image",
+              "image": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2F1762853526491_section_1_block_4_img.png?alt=media&token=ae1b65a1-fbb2-499f-be51-fafdebb2966c"
+            }
+          ],
+          "section_subtitle": "The Value We Provide and Dedicate",
+          "section_description": "An Efficient, Integrated, Adaptive, and Engaging Digital Solution"
+        },
+        {
+          "section_stroke_width": null,
+          "section_background_color": "",
+          "id": "3",
+          "section_title": "Main Features",
+          "blocks": [
+            {
+              "description": "Fast and interactive online exams with automatic grading.",
+              "image": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2F1763450081375_section_2_block_0_img.png?alt=media&token=d714135f-e000-426d-b620-286836ebb68b",
+              "image_type": "image",
+              "image_shape": "none",
+              "icon": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2F1763025477836_section_2_block_0_icon.svg?alt=media&token=ae9e1bfe-4c33-4fbc-8944-31f46c6d2c3a",
+              "image_position": null,
+              "image_stroke_width": null,
+              "title": "Digital Based Test (DBT)",
+              "icon_type": "svg",
+              "id": "1",
+              "image_stroke_color": "",
+              "label": "Digital Based Test (DBT)"
+            },
+            {
+              "image_stroke_color": "",
+              "icon_type": "svg",
+              "image_position": null,
+              "image_shape": "none",
+              "description": "Teachers can easily assign tasks online, set deadlines, and grade them instantly.",
+              "image_stroke_width": null,
+              "label": "Task",
+              "id": "2",
+              "image": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2F1763027375358_section_2_block_1_img.png?alt=media&token=d98cb541-6c73-4dbb-867b-7f8b3d45e1c3",
+              "title": "Assignments Made Easy",
+              "icon": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2F1763027378745_section_2_block_1_icon.svg?alt=media&token=51553d83-5bb2-4bfa-856c-b9472e8acce1",
+              "image_type": "image"
+            },
+            {
+              "image": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2F1763027858467_section_2_block_2_img.png?alt=media&token=bf1a654a-9228-49ef-a221-bbcb40fb24cb",
+              "image_type": "image",
+              "image_shape": "none",
+              "description": "A real-time attendance feature that helps parents, teachers, and schools monitor student presence with up-to-date data accessible anytime, anywhere.",
+              "image_stroke_width": null,
+              "icon": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2F1763027861663_section_2_block_2_icon.svg?alt=media&token=d9be170c-37cd-40e8-8558-b75c9f6c80a1",
+              "title": "Progressive Attendance Tracking",
+              "icon_type": "svg",
+              "image_stroke_color": "",
+              "image_position": null,
+              "id": "3",
+              "label": "Attendance"
+            }
+          ],
+          "section_stroke_color": "",
+          "section_description": "A Productive & Effective Classroom Management Solution",
+          "section_type": "flyer",
+          "section_subtitle": "School Platform’s Key Highlights"
+        },
+        {
+          "section_title": "Comprehensive Solutions to Enhance School Quality",
+          "section_stroke_width": null,
+          "section_type": "card_grid",
+          "id": "4",
+          "section_description": "",
+          "blocks": [
+            {
+              "image_position": null,
+              "icon": null,
+              "image_stroke_width": null,
+              "label": "",
+              "image": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2F1763046544889_section_3_block_0_img.png?alt=media&token=f8bfd049-0382-48e2-a975-948b7900b8ae",
+              "icon_type": null,
+              "id": "1",
+              "title": "Optimize Data Management",
+              "image_type": "image",
+              "description": "Manage school data efficiently to support better decision-making.",
+              "image_shape": "none",
+              "image_stroke_color": ""
+            },
+            {
+              "image_stroke_color": "",
+              "icon_type": null,
+              "id": "2",
+              "image_shape": "none",
+              "image_position": null,
+              "image_stroke_width": null,
+              "title": "Access Learning Content",
+              "icon": null,
+              "description": "Get interactive learning materials to support students’ learning process.",
+              "label": "",
+              "image": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2F1763046655021_section_3_block_1_img.png?alt=media&token=22988021-5b84-40a9-a14c-14eb82d3d51b",
+              "image_type": "image"
+            },
+            {
+              "icon": null,
+              "description": "A grading feature that helps teachers easily input and manage student scores.",
+              "id": "3",
+              "title": "Manage Student Grades",
+              "image_type": "image",
+              "image_stroke_width": null,
+              "image": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2F1763045770888_section_3_block_2_img.jpg?alt=media&token=4ab470be-90bf-40f8-9bb8-a5bb4f3d0765",
+              "image_position": null,
+              "label": "",
+              "icon_type": null,
+              "image_stroke_color": "",
+              "image_shape": "none"
+            },
+            {
+              "icon_type": null,
+              "image_position": null,
+              "image_stroke_width": null,
+              "image_stroke_color": "",
+              "id": "4",
+              "icon": null,
+              "image_shape": "none",
+              "image": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2F1763045779828_section_3_block_3_img.png?alt=media&token=a3e7d89a-e513-462f-a48a-b2dec77f576f",
+              "description": "Monitor students’ progress and engagement in each subject.",
+              "label": "",
+              "image_type": "image",
+              "title": "Track Student Performance"
+            }
+          ],
+          "section_stroke_color": "",
+          "section_background_color": "",
+          "section_subtitle": "Empowering schools with smart, integrated solution"
+        },
+        {
+          "section_type": "review_card",
+          "section_subtitle": "Honest reviews and feedback from our users.",
+          "section_description": "",
+          "blocks": [
+            {
+              "image_stroke_color": "",
+              "icon": null,
+              "label": "",
+              "image_type": "image",
+              "image_shape": "none",
+              "icon_type": null,
+              "image": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2F1763072868118_section_4_block_0_img.png?alt=media&token=c3fa2d0e-4c72-4ba4-a313-aa6102f08335",
+              "image_position": null,
+              "id": "1",
+              "image_stroke_width": null,
+              "description": "This platform has truly improved the way we manage daily school activities. The features are easy to understand, and everything—from attendance to assignments—feels more organized. It saves us a lot of time and helps the entire teaching process run smoothly.",
+              "title": "Dr. Emily Wilson | Head Master of SMABA"
+            },
+            {
+              "image_shape": "none",
+              "id": "2",
+              "image": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2F1763076202377_section_4_block_1_img.png?alt=media&token=c7fd91ba-84b1-415b-bd3f-2edf67961964",
+              "image_position": null,
+              "label": "",
+              "description": "A very helpful and reliable system for both teachers and students. The tools are comprehensive, and the interface is intuitive, making it easy for everyone to adapt quickly. Since using this platform, communication, learning, and data management at our school have become significantly more efficient.",
+              "icon_type": null,
+              "title": "Robert Dan, P.hD",
+              "image_type": "image",
+              "image_stroke_width": null,
+              "icon": null,
+              "image_stroke_color": ""
+            }
+          ],
+          "section_title": "What They Say",
+          "section_stroke_color": "",
+          "section_background_color": "",
+          "id": "5",
+          "section_stroke_width": null
+        }
+      ],
+      "banner_image": "https://firebasestorage.googleapis.com/v0/b/mediasekolah-1dfe4.appspot.com/o/frontend_settings%2F1763451188523_banner.jpg?alt=media&token=1f36905f-b2e0-4cf7-aaa6-e5a9b3391fe6",
+      "banner_title": "A Digital Future for Empowered Schools",
+      "banner_subtitle2": "Gain everything your school management, teachers, students, and parents need to build shared success in an integrated educational environment through the Pijar Sekolah platform."
+    },
+    {
+      "id": "privacy_policy",
+      "data": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"UTF-8\">\n<title>Privacy Policy - School Platform</title>\n<style>\n    body { font-family: Arial, sans-serif; line-height: 1.6; color: #222; }\n    h1, h2, h3 { color: #333; }\n    ul { margin-left: 20px; }\n</style>\n</head>\n<body>\n\n<h1>Privacy Policy</h1>\n\n<p>School Platform understands that User information is confidential and private; therefore, we are committed to protecting and securing User data in accordance with applicable laws and regulations.</p>\n\n<p>By registering and/or using the Services, the User is considered to have read, understood, and agreed to all contents of this Privacy Policy and grants consent to School Platform to obtain, collect, process, analyze, display, and use such data for the purposes stated in this Privacy Policy.</p>\n\n<p>Personal Data processed in providing the Services is obtained from Schools that have received explicit and lawful consent from Users. Accordingly, Schools appoint Operators who are responsible for providing User Data.</p>\n\n<h2>Collection of Personal Data and School Data</h2>\n\n<p>The collection and processing of personal data by School Platform is limited to relevant information necessary for its purposes, including:</p>\n\n<h3>1. Personal Data provided by Users:</h3>\n<ul>\n    <li>Full Name</li>\n    <li>School Name</li>\n    <li>Phone Number</li>\n    <li>Email</li>\n</ul>\n\n<h3>2. School Data for account activation:</h3>\n<ul>\n    <li>NPSN</li>\n    <li>School Name</li>\n    <li>Institution</li>\n    <li>Level</li>\n    <li>Address</li>\n    <li>Province</li>\n    <li>City/Regency</li>\n    <li>District</li>\n    <li>Education Status</li>\n</ul>\n\n<h3>3. Operator (Admin) Data:</h3>\n<ul>\n    <li>Name</li>\n    <li>Email</li>\n    <li>Phone Number</li>\n</ul>\n\n<h3>4. Data for full School Platform feature use:</h3>\n\n<h4>Subject Data</h4>\n<ul>\n    <li>Subject Code</li>\n    <li>Subject Name</li>\n    <li>Type</li>\n    <li>Description</li>\n</ul>\n\n<h4>Teacher Data</h4>\n<ul>\n    <li>Name</li>\n    <li>NIK</li>\n    <li>NIP</li>\n    <li>Address</li>\n    <li>Place/Date of Birth</li>\n    <li>Phone Number</li>\n    <li>Gender</li>\n    <li>Email</li>\n    <li>Subjects</li>\n    <li>Photo</li>\n</ul>\n\n<h4>Class Data</h4>\n<ul>\n    <li>Grade</li>\n    <li>Homeroom Teacher</li>\n    <li>Class Name</li>\n</ul>\n\n<h4>Student Data</h4>\n<ul>\n    <li>NISN</li>\n    <li>Name</li>\n    <li>Address</li>\n    <li>Gender</li>\n    <li>Class</li>\n    <li>Place/Date of Birth</li>\n    <li>Email</li>\n    <li>Photo (optional)</li>\n    <li>NIS</li>\n    <li>Religion</li>\n</ul>\n\n<h4>Parent Data</h4>\n<ul>\n    <li>Student Name</li>\n    <li>Class</li>\n    <li>Address</li>\n    <li>Father’s Name</li>\n    <li>Mother’s Name</li>\n    <li>Father’s Occupation</li>\n    <li>Mother’s Occupation</li>\n    <li>Father’s Phone</li>\n    <li>Mother’s Phone</li>\n    <li>Username</li>\n    <li>Password</li>\n    <li>Father’s Photo</li>\n    <li>Mother’s Photo</li>\n</ul>\n\n<p>The School is fully responsible for the accuracy, validity, completeness, and lawful consent of all data provided.</p>\n\n<h3>5. Data collected during Service use:</h3>\n<ul>\n    <li>IP address</li>\n    <li>Time zone setting</li>\n    <li>Browser type/plugin versions</li>\n    <li>Operating system</li>\n    <li>Platform</li>\n</ul>\n\n<h3>6. Data from third-party sources:</h3>\n<p>Such as financial service providers for payment processing.</p>\n\n<h2>Use of Personal Data</h2>\n<ul>\n    <li>Providing Services and platform functionality</li>\n    <li>User identification and verification</li>\n    <li>Contacting Users when necessary</li>\n    <li>Improving Services</li>\n    <li>Advertising, promotion, or commercial purposes</li>\n    <li>Sending service-related updates</li>\n    <li>Ensuring effective content delivery</li>\n    <li>Analyzing and optimizing user experience</li>\n</ul>\n\n<h2>Use of School Data</h2>\n<p>School Platform may use collected School Data for integration with local Education Office dashboards based on the School’s location.</p>\n\n<h2>Storage of Personal Data</h2>\n<ul>\n    <li>Data is encrypted and verified during operation.</li>\n    <li>If School Platform ceases operations, Data may be retained up to 5 years.</li>\n    <li>If a School discontinues subscription, Data may be retained up to 5 years.</li>\n    <li>Third-party cloud infrastructure is used securely.</li>\n</ul>\n\n<h2>Cookies</h2>\n<p><strong>School Platform does not use cookies or any cookie-based tracking technologies.</strong></p>\n<p>No cookies are created, stored, or used for analytics, personalization, or advertising. If cookies are introduced in the future, this policy will be updated and Users will be notified.</p>\n\n<h2>User Data Security and Privacy</h2>\n\n<h3>Security</h3>\n<p>We implement safeguards to protect User Data from loss, unauthorized access, or unlawful processing. Users must keep passwords, OTP codes, and security credentials secure.</p>\n\n<p>In case of a data breach, School Platform will notify Users according to regulations.</p>\n\n<h3>Privacy</h3>\n<p>User Personal Data will only be used for delivering Services and will not be shared with third parties without consent, except when required by law.</p>\n\n<h2>Correction and Updating of Personal Data</h2>\n<p>Users must update their Personal Data through the School Platform website when changes occur.</p>\n\n<h2>Marketing and Promotional Materials</h2>\n<p>School Platform may send marketing and promotional materials related to our Services. Users may opt out anytime via WhatsApp: <strong>+6281288502222</strong>.</p>\n\n<h2>Disclosure, Transfer, or Distribution of Data</h2>\n<ul>\n    <li>User consent is required unless mandated by law.</li>\n    <li>Data must be verified for accuracy and purpose.</li>\n    <li>Disclosure may occur for lawful law enforcement requests.</li>\n</ul>\n\n<h2>User Rights</h2>\n<p>Users may request correction, access, or deletion of their Personal Data by contacting <strong>support@mediasekolah.id</strong>.</p>\n\n<p>Requests must include:</p>\n<ul>\n    <li>Full identity</li>\n    <li>Type of request</li>\n    <li>Clear explanation</li>\n</ul>\n\n<p>School Platform may reject requests that fail verification or conflict with regulations.</p>\n\n<h2>Deletion or Destruction of Personal Data</h2>\n<p>Personal Data may be deleted only after validation and verification. Deleting the app or stopping access does <strong>not</strong> automatically delete your data.</p>\n\n</body>\n</html>"
+    },
+    {
+      "id": "term_of_use",
+      "data": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"UTF-8\" />\n<title>Terms & Conditions – School Platform</title>\n</head>\n<body>\n\n<h1>Terms & Conditions</h1>\n\n<p>\nSchool Platform (hereinafter referred to as “School Platform”, “Service”, or “We”) is an educational platform designed to support integrated digital learning systems, helping schools create an effective, modern, and enjoyable learning experience.\n</p>\n\n<p>\nBy using School Platform, Users (“You” or “Users”) agree to comply with all applicable guidelines, rules, or terms, which may be updated periodically. All guidelines and rules (including but not limited to the School Platform Privacy Policy) apply. School Platform may also offer additional services subject to these Terms or separate terms.\n</p>\n\n<p>\nBy registering and/or using the site www.mediasekolah.id, you are considered to have read, understood, and agreed to all contents of these Terms of Use. If you do not agree with any part of these Terms, you may not use School Platform.\n</p>\n\n<h2>Definitions</h2>\n<ul>\n  <li><strong>Account</strong>: A registered user account on School Platform.</li>\n  <li><strong>Application</strong>: Software that combines features, technology, content, and products provided by School Platform.</li>\n  <li><strong>Personal Data</strong>: Any identifiable information about a person, directly or indirectly.</li>\n  <li><strong>Profile Data</strong>: Data displayed on a user's profile page.</li>\n  <li><strong>User</strong>: Individuals registered and granted access to the platform.</li>\n  <li><strong>Child</strong>: Users under the age of 18.</li>\n  <li><strong>Student</strong>: Users engaging in learning within a school.</li>\n  <li><strong>Parent/Guardian</strong>: Users responsible for a Child's use of the Service.</li>\n  <li><strong>School</strong>: Educational institutions subscribing to School Platform.</li>\n  <li><strong>School Operator</strong>: Staff responsible for managing data and system operations in School Platform.</li>\n  <li><strong>Subscription Contract</strong>: Agreement outlining terms of service usage and data authorization.</li>\n  <li><strong>Service</strong>: School Platform digital education platform.</li>\n  <li><strong>Platform</strong>: The digital environment provided by School Platform.</li>\n  <li><strong>Trial</strong>: A 30-day free access period to all School Platform features.</li>\n</ul>\n\n<h2>Account Usage & User Conduct</h2>\n<p>\nOnly registered Users may access the Service. Accounts are categorized into Operators, Teachers, Students, and Parents. Operators manage User data and provide complete and accurate information when creating accounts.\n</p>\n\n<p>Users must provide correct data to activate accounts, including school data, operator data, and required migration data such as subject lists, teacher data, classes, students, and parents.</p>\n\n<p>Users are responsible for maintaining confidentiality of their accounts and must report unauthorized access immediately.</p>\n\n<h2>Service Functionality</h2>\n<p>\nSchool Platform may only be used by authorized Users. Any misuse or losses resulting from a User’s actions are their own responsibility.\n</p>\n\n<h2>Intellectual Property Rights</h2>\n<p>\nAll intellectual property related to School Platform—including name, logo, code, technology, and business models—is owned by School Platform and protected by Indonesian law. Users may not reproduce or modify any part of the Service.\n</p>\n\n<h2>Fees & Payment</h2>\n<p>\nSchools outside the trial period must pay subscription fees as outlined in the Subscription Contract.\n</p>\n\n<h2>Prohibitions & Liability Limitations</h2>\n<p>\nUsers are prohibited from collecting, processing, or extracting system data without permission, or attempting to breach system security.\n</p>\n\n<p>\nSchool Platform is not responsible for damages caused by:\n</p>\n<ul>\n  <li>User errors or negligence</li>\n  <li>Delays, bugs, or service disruptions</li>\n  <li>Third-party content</li>\n  <li>Unauthorized payments</li>\n  <li>Viruses, hacking, or hardware damage</li>\n  <li>Force majeure events</li>\n</ul>\n\n<h2>Feedback & Complaints</h2>\n<p>\nFor questions or complaints, Users may contact School Platform at:\n</p>\n\n<p>\n<strong>Email:</strong> support@mediasekolah.id<br>\n<strong>WhatsApp:</strong> +6281288502222<br>\n<strong>Office Address:</strong> Gedung Transvision, Jl. Prof. DR. Soepomo No. 139, Tebet Barat, Jakarta Selatan 12810\n</p>\n\n<p>\nComplaint channels may be updated through the website www.mediasekolah.id.\n</p>\n\n<h2>Force Majeure</h2>\n<p>\nSchool Platform is not liable for delays or failures caused by events beyond reasonable control, including natural disasters, epidemics, riots, war, or legal changes. School Platform will notify users within 7 days of any such event.\n</p>\n\n<h2>Governing Law</h2>\n<p>\nThese Terms are governed by the laws of the Republic of Indonesia, including Civil Code regulations.\n</p>\n\n<h2>Closing Provision</h2>\n<p>\nThese Terms & Conditions take effect as of <strong>15 November 2025</strong>.\n</p>\n\n</body>\n</html>"
+    }
+  ]
+}
